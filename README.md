@@ -95,8 +95,6 @@ To develop a Java-based coastal hazard information and community reporting appli
 
 ---
 
-## 🗂️ Project Structure
-
 ### 📐 UML Class Diagram
 
 ```mermaid
@@ -224,11 +222,10 @@ MINGWIT/
 
 ## 🚀 Future Improvements
 
-- 🔔 Push notifications for new advisories and confirmed incidents near the user.
-- 📴 Offline mode for viewing saved advisories and learning materials.
+- 🔔 Real-Time Notifications for new official advisories and confirmed coastal incidents in    affected areas.
+- 📴 Offline Access to allow users to use selected application features even without an internet connection.
 - 🗺️ Expansion to other coastal provinces beyond Batangas.
 - 📊 Statistics and trend dashboards for confirmed incidents.
-- 🌐 Additional language options alongside Filipino.
 - 🤝 Integration with local government units and fisheries agencies for faster official updates.
 
 ---
