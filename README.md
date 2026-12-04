@@ -29,11 +29,9 @@
 
 ## 📍 Project Overview
 
-Fisheries are a major source of food, livelihood, and income for millions of Filipinos. Yet fish kills, water pollution, red tide, illegal fishing, and overfishing continue to threaten both marine ecosystems and the families who depend on them.
+MINGWIT: Batangas Coastal System is a coastal hazard information and community reporting application designed for small-scale fishers and coastal communities in Batangas. It addresses the difficulty of accessing timely, location-specific coastal information because reports and advisories are scattered across different sources.
 
-In Batangas, timely and location-specific information about these hazards is often **scattered across different sources**, and delays can mean risk, lost fishing days, and financial loss.
-
-**MINGWIT** brings everything into one place. Users can view coastal locations and confirmed incidents, read official advisories, submit their own observations with photo evidence, and learn about coastal and marine hazards. Every community report is **reviewed by an administrator** before it becomes a confirmed incident, so users can tell verified information from unverified submissions.
+MINGWIT provides a centralized platform where users can view coastal incidents, access official advisories, submit community reports, and explore educational materials about coastal and marine hazards. It aims to help small-scale fishers make informed decisions, promote coastal awareness, and protect marine resources and the livelihoods of coastal communities.
 
 ---
 
@@ -86,14 +84,14 @@ To develop a Java-based coastal hazard information and community reporting appli
 
 | Principle | How It Is Used in MINGWIT |
 |:---|:---|
-| 🏗️ **Classes & Objects** | Blueprints for system entities such as `User`, `CoastalHazard`, `Report`, and `Advisory`. |
-| ⚙️ **Methods** | Actions like `submitReport()`, `updateReportStatus()`, and `displayHazardInformation()`. |
-| 🔒 **Encapsulation** | Private attributes with getters and setters protect user data, reports, and advisory details. |
-| 🌿 **Inheritance** | `RedTide`, `WaterPollution`, `IllegalFishing`, and other hazard types inherit from the general `CoastalHazard` class. |
-| 🔄 **Polymorphism** | Each hazard type implements `displayPrecautions()` in its own way. |
-| 🎭 **Abstraction** | Complex details are hidden behind the necessary operations for handling hazards and reports. |
-| 🚨 **Exception Handling** | `try`, `catch`, and `finally` handle invalid input and unexpected errors. |
-| 📦 **Arrays / Data Handling** | Arrays and collections store and process reports and advisories. |
+| 🏗️ **Classes & Objects** | Classes such as `User`, `Admin`, `Report`, `Advisory`, and `CoastalHazard` represent the main components of the system. Objects are created from these classes to manage user accounts, reports, and coastal information. |
+| ⚙️ **Methods** | Methods perform system actions, such as `submitReport()`, `verifyReport()`, `rejectReport()`, and `displayHazardInformation()`. |
+| 🔒 **Encapsulation** | User information and report details are protected using private attributes and accessed or modified through getters and setters. |
+| 🌿 **Inheritance** | Specific hazard classes such as `RedTide`, `WaterPollution`, and `IllegalFishing` inherit common attributes and methods from the parent class `CoastalHazard`. |
+| 🔄 **Polymorphism** | Different hazard classes can have their own implementation of the same method, such as displayPrecautions(), to show appropriate safety precautions for each hazard. |
+| 🎭 **Abstraction** | The `CoastalHazard` class defines common methods and properties while hiding unnecessary implementation details from other parts of the system. |
+| 🚨 **Exception Handling** | Try-catch blocks handle errors, such as invalid report information, missing required fields, and database connection problems. |
+| 📦 **Arrays / Data Handling** | Arrays can store and organize multiple coastal reports, hazard categories, and advisories for processing and displaying information.
 
 ---
 
