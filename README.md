@@ -215,7 +215,7 @@ MINGWIT/
 - Educational content on coastal and marine hazards, marine life, and conservation.
 - Available in the **Filipino language**.
 
-### ⚠️ Limitations
+### ⚠️ Known Limitations
 - 🌐 **Internet connection required** to load the map, view updates, and submit reports.
 - 🔮 **No automatic hazard detection or prediction.** The system relies on official advisories and community submissions.
 - 🛡️ **Administrative verification required.** Community reports are not treated as verified until an administrator confirms them.
