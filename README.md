@@ -1,26 +1,29 @@
 <div align="center">
 
-<img src="assets/header.jpg" alt="MINGWIT: Batangas Coastal System header" width="100%"/>
+  <!-- HEADER IMAGE -->
+  <img src="https://raw.githubusercontent.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/d14dfb3afaa74117229d423d2b2c4989b47ee947/header.jpg"
+       alt="MINGWIT: Batangas Coastal System Header"
+       width="100%">
 
-![OOP101](https://img.shields.io/badge/OOP101-FINAL_PROJECT-2F4A28?style=for-the-badge&logo=openjdk&logoColor=F7E8D7)
-![SECTION](https://img.shields.io/badge/SECTION-CS2105-D5B16F?style=for-the-badge&labelColor=6C4F36)
-![LANGUAGE](https://img.shields.io/badge/LANGUAGE-FILIPINO-667126?style=for-the-badge&labelColor=6C4F36)
-![COVERAGE](https://img.shields.io/badge/COVERAGE-BATANGAS_COAST-8BA9D5?style=for-the-badge&labelColor=2F4A28)
+  <h1>🌊 MINGWIT: Batangas Coastal System</h1>
 
-![Flutter](https://img.shields.io/badge/Flutter-FRONTEND-02569B?style=flat&logo=flutter&logoColor=white)
-![Java](https://img.shields.io/badge/Java-BACKEND-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring_Boot](https://img.shields.io/badge/Spring_Boot-API_Development-6DB33F?style=flat&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-DATABASE-4479A1?style=flat&logo=mysql&logoColor=white)
+  <p>
+    A coastal awareness and information platform with a community reporting system designed to help small-scale fishers and coastal communities in Batangas stay informed about coastal hazards, promote safety, and protect marine resources.
+  </p>
+
+  <!-- PROJECT INFORMATION BADGES -->
+  <img src="https://img.shields.io/badge/OOP101-FINAL_PROJECT-2F4A28?style=for-the-badge&logo=openjdk&logoColor=F7E8D7">
+  <img src="https://img.shields.io/badge/SECTION-CS2105-D5B16F?style=for-the-badge&labelColor=6C4F36">
+  <img src="https://img.shields.io/badge/LANGUAGE-FILIPINO-667126?style=for-the-badge&labelColor=6C4F36">
+  <img src="https://img.shields.io/badge/COVERAGE-BATANGAS_COAST-8BA9D5?style=for-the-badge&labelColor=2F4A28">
+<br>
+  <!-- TECHNOLOGIES USED -->
+  <img src="https://img.shields.io/badge/Flutter-FRONTEND-02569B?style=flat&logo=flutter&logoColor=white">
+  <img src="https://img.shields.io/badge/Java-BACKEND-ED8B00?style=flat&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/Spring_Boot-API_Development-6DB33F?style=flat&logo=springboot&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-DATABASE-4479A1?style=flat&logo=mysql&logoColor=white">
 
 </div>
-
----
-
-## ⚓ Project Title
-
-# 🌊 MINGWIT: Batangas Coastal System
-
-> A coastal hazard information and community reporting application for the small-scale fishers and coastal communities of Batangas.
 
 ---
 
