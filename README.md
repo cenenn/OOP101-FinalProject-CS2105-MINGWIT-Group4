@@ -313,7 +313,9 @@ We would like to extend our gratitude to our instructor for the guidance and sup
 
 <div align="center">
 
-<img src="assets/footer.jpg" alt="MINGWIT footer" width="100%"/>
-
+<!-- FOOTER IMAGE -->
+<img src="https://raw.githubusercontent.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/11cd24f96c384924526c175e918ad7c247ee4859/footer.jpg"
+     alt="MINGWIT Footer"
+     width="100%">
 
 </div>
