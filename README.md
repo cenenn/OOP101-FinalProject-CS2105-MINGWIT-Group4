@@ -42,10 +42,6 @@
     &nbsp; | &nbsp;
     <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-project-structure">Structure</a>
     &nbsp; | &nbsp;
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-scope-and-limitations">Scope And Limitations</a>
-    &nbsp; | &nbsp;
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-future-improvements">Improvements</a>
-    &nbsp; | &nbsp;
     <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-sample-screenshots">Screenshots</a>
     &nbsp; | &nbsp;
     <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#️-how-to-run-the-program">How to Run</a>
