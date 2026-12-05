@@ -109,15 +109,15 @@ To develop a Java-based coastal hazard information and community reporting appli
 ## 🧬 OOP Principles Applied
 
 | Principle | How It Is Used in MINGWIT |
-|:---|:---|
-| 🏗️ **Classes & Objects** | Classes such as `User`, `Admin`, `Report`, `Advisory`, and `CoastalHazard` represent the main components of the system. Objects are created from these classes to manage user accounts, reports, and coastal information. |
-| ⚙️ **Methods** | Methods perform system actions, such as `submitReport()`, `verifyReport()`, `rejectReport()`, and `displayHazardInformation()`. |
-| 🔒 **Encapsulation** | User information and report details are protected using private attributes and accessed or modified through getters and setters. |
-| 🌿 **Inheritance** | Specific hazard classes such as `RedTide`, `WaterPollution`, and `IllegalFishing` inherit common attributes and methods from the parent class `CoastalHazard`. |
-| 🔄 **Polymorphism** | Different hazard classes can have their own implementation of the same method, such as displayPrecautions(), to show appropriate safety precautions for each hazard. |
-| 🎭 **Abstraction** | The `CoastalHazard` class defines common methods and properties while hiding unnecessary implementation details from other parts of the system. |
-| 🚨 **Exception Handling** | Try-catch blocks handle errors, such as invalid report information, missing required fields, and database connection problems. |
-| 📦 **Arrays / Data Handling** | Arrays can store and organize multiple coastal reports, hazard categories, and advisories for processing and displaying information.
+|---|---|
+| 🏗️ *Classes and Objects* | Classes such as `Account`, `CoastalReport`, `Bulletin`, `Article`, and `CoastalHazard` represent the main components of the system. Objects are created from these classes to manage accounts, reports, advisories, and hazard information. |
+| ⚙️ *Methods* | Methods define the operations performed by the system, such as submitting reports, reviewing submissions, managing advisories, and generating hazard-specific observation guidance. |
+| 🔒 *Encapsulation* | Entity data is organized within classes, with controlled access to attributes through their defined methods and accessors. |
+| 🌿 *Inheritance* | Specific hazard classes, including `BloomHazard`, `OilSpillHazard`, and `OtherHazard`, inherit shared properties and behavior from the `CoastalHazard parent` class. |
+| 🔄 *Polymorphism* | Hazard subclasses provide their own implementations of the `observationPrompt()` method. The application can use the common parent type while displaying guidance appropriate to the specific hazard. |
+| 🎭 *Abstraction* | The parent hazard class defines common hazard behavior while allowing individual hazard subclasses to provide their own implementations. |
+| 🚨 *Exception Handling* | The backend handles errors involving invalid requests, authentication, report processing, and other application operations. |
+| 📦 *Data Handling* | Collections and database repositories are used to manage and retrieve multiple accounts, reports, advisories, and other application records.
 
 ---
 
@@ -308,9 +308,9 @@ cd MINGWIT
 
 | Member | Role | GitHub |
 |:---:|:---:|:---:|
-| **De Castro, Angelo N.** | 🎨 UI/UX Designer / Lead Programmer | [TBD](GITHUB_LINK) |
-| **Mendoza, Arrianne Mae M.** | 📝 Documentation / Lead Programmer | [TBD](GITHUB_LINK) |
-| **Socito, Cenen E.** | 🧭 Project Leader / Lead Programmer | [TBD](GITHUB_LINK) |
+| **De Castro, Angelo N.** | 🎨 UI/UX Designer | [@decastroangelo2020-beep](https://github.com/decastroangelo2020-beep) |
+| **Mendoza, Arrianne Mae M.** | 📝 Documentation | [@rya187](https://github.com/rya187) |
+| **Socito, Cenen E.** | 🧭 Project Leader / Lead Programmer | [@cenenn](https://github.com/cenenn) |
 
 </div>
 
