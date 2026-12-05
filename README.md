@@ -24,8 +24,25 @@
   <img src="https://img.shields.io/badge/MySQL-DATABASE-4479A1?style=flat&logo=mysql&logoColor=white">
 
 </div>
-
----
+  
+<p align="center" style="text-align: center;">
+  <sub>
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-project-overview">Project Overview</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-main-features">Main Features</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-oop-principles-applied">OOP Principles</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-uml-class-diagram">UML Class Diagram</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-project-structure">Project Structure</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#%EF%B8%8F-how-to-run-the-program">How To Run</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-team-members">Team Members</a>
+  </sub>
+</p>
+<hr>
 
 ## 📍 Project Overview
 
