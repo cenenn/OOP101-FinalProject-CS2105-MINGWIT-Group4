@@ -25,23 +25,36 @@
 
 </div>
   
-<p align="center" style="text-align: center;">
+<div align="center">
+
   <sub>
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-project-overview">Project Overview</a>
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-project-overview">Overview</a>
     &nbsp; | &nbsp;
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-main-features">Main Features</a>
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-project-objectives">Objectives</a>
     &nbsp; | &nbsp;
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-oop-principles-applied">OOP Principles</a>
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-main-features">Features</a>
     &nbsp; | &nbsp;
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-uml-class-diagram">UML Class Diagram</a>
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#️-technologies-used">Tech Used</a>
     &nbsp; | &nbsp;
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-project-structure">Project Structure</a>
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-oop-principles-applied">OOP</a>
     &nbsp; | &nbsp;
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#%EF%B8%8F-how-to-run-the-program">How To Run</a>
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-uml-class-diagram">UML</a>
     &nbsp; | &nbsp;
-    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/edit/main/README.md#-team-members">Team Members</a>
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-project-structure">Structure</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-scope-and-limitations">Scope And Limitations</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-future-improvements">Improvements</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-sample-screenshots">Screenshots</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#️-how-to-run-the-program">How to Run</a>
+    &nbsp; | &nbsp;
+    <a href="https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4#-team-members">Team</a>
   </sub>
-</p>
+
+</div>
+
 <hr>
 
 ## 📍 Project Overview
