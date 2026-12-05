@@ -1,0 +1,39 @@
+name: coastwatch
+description: MINGWIT coastal awareness for Batangas.
+publish_to: none
+version: 0.1.1+2
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  http: ^1.5.0
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+  image_picker: ^1.2.0
+  url_launcher: ^6.3.2
+  uuid: ^4.5.1
+  firebase_core: ^4.2.1
+  firebase_messaging: ^16.0.4
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/gradient_background.png
+    - assets/mascot.png
+    - assets/anilao.jpg
+    - assets/DM-Sans-OFL.txt
+    - assets/Noto-COPYING.txt
+  fonts:
+    - family: DM Sans
+      fonts:
+        - asset: assets/dm.ttf
+    - family: NotoSansEgyptianHieroglyphs
+      fonts:
+        - asset: assets/fish.ttf
