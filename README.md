@@ -122,111 +122,222 @@ To develop a Java-based coastal hazard information and community reporting appli
 ---
 
 ### 📐 UML Class Diagram
-
 ```mermaid
 classDiagram
-    direction TB
+    direction LR
 
-    class User {
-        -int userID
-        -String name
-        -String email
-        -String password
-        +register()
-        +login()
-        +viewProfile()
+    class Account {
+        -id
+        -email
+        -passwordHash
+        -firstName
+        -lastName
+        -municipality
+        -barangay
+        -Role role
+        +isAdmin()
+        +getters()
+    }
+    class Role {
+        <<enumeration>>
+        COMMUNITY
+        ADMIN
+    }
+    class LoginSession {
+        -digest
+        -Account account
+        -expires
+        +getters()
     }
 
-    class Admin {
-        -int adminID
-        -String name
-        -String email
-        -String password
-        +reviewReport()
-        +verifyReport()
-        +rejectReport()
-        +updateReportStatus()
+    class CoastalReport {
+        -id
+        -version
+        -reporterId
+        -Hazard hazard
+        -Status status
+        -area
+        -lat
+        -lon
+        -description
+        -observedAt
+        -submittedAt
+        -reviewedAt
+        -priority
+        -urgent
+        -hasPhoto
+        -reviewerId
+        -note
+        -source
+        -sourceDate
+        -dissolvedOxygen
+        +independentAndNearby()
+        +prioritize()
+        +review()
+        +view()
+        +owner()
+    }
+    class Status["CoastalReport.Status"] {
+        <<enumeration>>
+        PENDING_REVIEW
+        REVIEWED
+        OFFICIAL_SOURCE
+        DISMISSED
+    }
+    class EvidencePhoto {
+        -id
+        -bytes
+        +jpeg()
     }
 
+    class Hazard {
+        <<enumeration>>
+        RED_TIDE
+        WATER_POLLUTION
+        ILLEGAL_FISHING
+        COASTAL_EROSION
+        OIL_SPILL
+        OTHER
+        +guidance()
+    }
     class CoastalHazard {
         <<abstract>>
-        -int hazardID
-        -String hazardType
-        -String description
-        -String location
-        -Date dateReported
-        +displayHazardInformation()
-        +displayPrecautions()*
+        -hazardID
+        -hazardType
+        -description
+        +observationPrompt()*
+    }
+    class BloomHazard {
+        +observationPrompt()
+    }
+    class OilSpillHazard {
+        +observationPrompt()
+    }
+    class OtherHazard {
+        +observationPrompt()
     }
 
-    class FishKill {
-        +displayPrecautions()
+    class ReportService {
+        +submit()
+        +review()
+        +photo()
     }
-    class WaterPollution {
-        +displayPrecautions()
+    class Repositories {
+        <<interface>>
+        Accounts
+        ReportRepository
+        Bulletins
     }
-    class RedTide {
-        +displayPrecautions()
+    class Coast {
+        -towns
+        +check()
+        +km()
+        +official()
     }
-    class IllegalFishing {
-        +displayPrecautions()
-    }
-    class Overfishing {
-        +displayPrecautions()
-    }
-
-    class Report {
-        -int reportID
-        -int userID
-        -String description
-        -String location
-        -String photoEvidence
-        -String status
-        +submitReport()
-        +updateReportStatus()
-        +viewReportStatus()
+    class CoastArea {
+        -name
     }
 
-    class Advisory {
-        -int advisoryID
-        -String title
-        -String description
-        -String source
-        -Date datePublished
-        +displayAdvisory()
-        +updateAdvisory()
-        +viewAdvisory()
+    class Bulletin {
+        -id
+        -area
+        -title
+        -body
+        -source
+        -sourceDate
+        -publishedAt
+        -withdrawnAt
+        -delivery
+        +view()
+        +withdraw()
+    }
+    class Article {
+        -id
+        -title
+        -url
+        -publisher
+        -publishedAt
+        -imageUrl
+        -batangasMatched
+        +getters()
+    }
+    class LearningMaterial {
+        -id
+        -title
+        -description
+        -content
+        -published
+        -createdAt
+        -updatedAt
+        +update()
+    }
+    class CoastalSources {
+        +refresh()
+        +officialNotices()
+        +monitoringUpdates()
+    }
+    class PushDispatcher {
+        +deliver()
     }
 
-    CoastalHazard <|-- FishKill
-    CoastalHazard <|-- WaterPollution
-    CoastalHazard <|-- RedTide
-    CoastalHazard <|-- IllegalFishing
-    CoastalHazard <|-- Overfishing
+    CoastalHazard <|-- BloomHazard
+    CoastalHazard <|-- OilSpillHazard
+    CoastalHazard <|-- OtherHazard
 
-    User "1" --> "0..*" Report : submits
-    Admin "1" --> "0..*" Report : reviews
-    Admin "1" --> "0..*" Advisory : manages
-    Report "0..*" --> "0..1" CoastalHazard : describes
+    Account --> Role : role
+    Account "1" --> "0..*" LoginSession : has
+    Account "1" --> "0..*" CoastalReport : submits
+    Account "1" --> "0..*" CoastalReport : reviews (admin)
+    Account --> Bulletin : publishes (admin)
+    Account --> LearningMaterial : manages (admin)
+    CoastalReport --> Hazard : hazard
+    CoastalReport --> Status : status
+    CoastalReport "1" --> "0..1" EvidencePhoto : has
+    Hazard ..> CoastalHazard : guidance() returns
+    ReportService ..> CoastalReport : submits / reviews
+    ReportService ..> Repositories : uses
+    ReportService ..> Coast : validates
+    Coast "1" --> "15" CoastArea : towns
+    CoastalSources --> Article : creates
+    CoastalSources --> Bulletin : imports
+    PushDispatcher ..> Bulletin : delivers
 ```
 
-### 📁 Project Structure
+</details>
 
-<!-- TODO: Update to match your actual repository 
+### 📁 Repository Structure
 
 ```
-MINGWIT/
+OOP101-FinalProject-CS2105-MINGWIT-Group4/
+│
 ├── src/
-│   ├── models/         # User, Admin, CoastalHazard (+ subclasses), Report, Advisory
-│   ├── services/       # Report handling, validation, data processing
-│   ├── ui/             # Screens and layouts
-│   └── Main.java       # Entry point
-├── assets/             # Images, icons, learning materials
-├── docs/               # Proposal, UML diagram, documentation
+│   ├── Main.java
+│   ├── User.java
+│   ├── Admin.java
+│   ├── CoastalHazard.java        # abstract parent class
+│   ├── FishKill.java
+│   ├── WaterPollution.java
+│   ├── RedTide.java
+│   ├── IllegalFishing.java
+│   ├── Overfishing.java
+│   ├── Report.java
+│   ├── Advisory.java
+│   ├── ReportStatus.java         # enum: UNVERIFIED, CONFIRMED, REJECTED
+│   ├── InvalidInputException.java
+│   └── ...
+│
+├── docs/
+│   ├── Project-Proposal.pdf
+│   ├── UML-Diagram.png
+│   └── ...
+│
+├── screenshots/
+│   └── ...
+│
+├── header.jpg
+├── footer.jpg
 └── README.md
 ```
--->
----
 
 ## 🧭 Scope and Limitations
 
@@ -256,50 +367,115 @@ MINGWIT/
 
 ---
 
-## 📸 Sample Screenshots
 
-<!-- TODO: Replace placeholders with real screenshots, e.g. ![Home](docs/screenshots/home.png) -->
+## 📸 Sample Screenshots
 
 <div align="center">
 
-| Login / Sign Up | Home & Map | News & Advisories |
+| Loading Page | Login / Sign Up | Home & Map |
 |:---:|:---:|:---:|
-| ![Login](https://placehold.co/220x440/F7E8D7/2F4A28?text=Login) | ![Home](https://placehold.co/220x440/AFC8D4/2F4A28?text=Home+%26+Map) | ![News](https://placehold.co/220x440/D6B38B/2F4A28?text=News) |
+| ![Loading](https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/blob/main/Screenshots/LoadingPage.png?raw=true) | ![Login](https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/blob/main/Screenshots/LoginPage.png?raw=true) | ![Home](https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/blob/main/Screenshots/HomePage.png?raw=true) |
 
-| Community Report | Learnings | Admin Dashboard |
+| Community Report | News & Advisories | Learnings |
 |:---:|:---:|:---:|
-| ![Report](https://placehold.co/220x440/8BA9D5/2F4A28?text=Report) | ![Learnings](https://placehold.co/220x440/F7E8D7/667126?text=Learnings) | ![Admin](https://placehold.co/220x440/D5B16F/2F4A28?text=Admin) |
+| ![Report](https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/blob/main/Screenshots/ReportPage.png?raw=true) | ![News](https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/blob/main/Screenshots/NewsPage.png?raw=true) | ![Learnings](https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/blob/main/Screenshots/LearnPage.png?raw=true) |
+
+| Profile |
+|:---:|
+| ![Profile](https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4/blob/main/Screenshots/Profile.png?raw=true) |
 
 </div>
 
 ---
 
 ## ▶️ How to Run the Program
-<!--
-### Requirements
-- Java Development Kit (JDK) _(add version, e.g. 17 or higher)_
-- An IDE such as _(Android Studio / IntelliJ IDEA / NetBeans / Eclipse)_
-- Git
-- Internet connection (for the map and report submission)
 
-### Steps
+MINGWIT has three parts: a **MySQL database**, a **Spring Boot (Java) backend**, and a **Flutter mobile app**. Start them in that order.
+
+### 📋 Requirements
+
+| Tool | Version | Used for |
+|:---|:---|:---|
+| Git | any | Cloning the repository |
+| Java Development Kit (JDK) | 17 or higher | Running the Spring Boot backend |
+| MySQL Server | 8.x | Database |
+| Flutter SDK | 3.x (stable) | Running the mobile app |
+| Android Studio (emulator) or an Android phone | any | Running the app |
+
+> 🌐 An internet connection is required to load the map, news, and advisories, and to submit reports.
+
+### 🚀 Steps
+
+**1. Clone the repository**
 
 ```bash
-# 1. Clone the repository
-git clone <REPOSITORY_LINK>
-
-# 2. Go to the project folder
-cd MINGWIT
-
-# 3. Open the project in your IDE
-#    (File > Open > select the MINGWIT folder)
-
-# 4. Build the project and run Main.java
+git clone https://github.com/cenenn/OOP101-FinalProject-CS2105-MINGWIT-Group4.git
+cd OOP101-FinalProject-CS2105-MINGWIT-Group4
 ```
 
-<!-- TODO: Replace <REPOSITORY_LINK> and add any extra setup (API keys, database, emulator) -->
+**2. Create the database**
 
----
+Open MySQL (Workbench or the command line) and run:
+
+```sql
+CREATE DATABASE mingwit;
+```
+
+**3. Configure the backend**
+
+Open the backend's `src/main/resources/application.properties` and set your MySQL details:
+
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/mingwit
+spring.datasource.username=YOUR_MYSQL_USERNAME
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+spring.jpa.hibernate.ddl-auto=update
+```
+
+<!-- TODO: Add the admin account setup here. The proposal says admin accounts are created by system configuration, not by self-registration. -->
+<!-- TODO: If you use a different database name, port, or file layout, update the lines above. -->
+
+**4. Run the backend**
+
+```bash
+cd backend            # TODO: use your backend folder name
+./mvnw spring-boot:run
+```
+
+On Windows, use `mvnw.cmd spring-boot:run` instead. The API starts at `http://localhost:8080`.
+
+**5. Run the mobile app**
+
+Open a new terminal, make sure an emulator is running or your phone is connected, then:
+
+```bash
+cd mobile             # TODO: use your Flutter folder name
+flutter pub get
+flutter run
+```
+
+> 📱 The Android emulator reaches your computer at `http://10.0.2.2:8080`. If you use a real phone, use your computer's local IP address instead (for example `http://192.168.1.10:8080`), and set it as the API base URL in the app's configuration.
+
+### ✅ Checking That It Works
+
+1. The app opens on the loading page, then the **Login / Sign Up** screen.
+2. Sign up as a new user, log in, and open the **Home** map.
+3. Log in with the administrator account to see the **review queue** on the Report tab.
+
+### 🔔 Optional: Push Notifications
+
+Push advisories are **off by default**. To turn them on, add your own Firebase project configuration (Firebase Cloud Messaging) to the backend and the Flutter app.
+
+### 🛠️ Troubleshooting
+
+| Problem | Fix |
+|:---|:---|
+| `Access denied for user` | Check the username and password in `application.properties`. |
+| `Communications link failure` | Make sure MySQL is running on port 3306. |
+| `Port 8080 already in use` | Add `server.port=8081` to `application.properties`, then update the app's API URL. |
+| App cannot reach the backend | Check that the backend is running and the API base URL matches (`10.0.2.2` for the emulator). |
+| `flutter` command not found | Install the Flutter SDK and add it to your PATH, then run `flutter doctor`. |
+
 
 
 ## 👥 Team Members
@@ -313,7 +489,6 @@ cd MINGWIT
 | **Socito, Cenen E.** | 🧭 Project Leader / Lead Programmer | [@cenenn](https://github.com/cenenn) |
 
 </div>
-
 
 ---
 
