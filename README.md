@@ -14,7 +14,7 @@
   <!-- PROJECT INFORMATION BADGES -->
   <img src="https://img.shields.io/badge/OOP101-FINAL_PROJECT-2F4A28?style=for-the-badge&logo=openjdk&logoColor=F7E8D7">
   <img src="https://img.shields.io/badge/SECTION-CS2105-D5B16F?style=for-the-badge&labelColor=6C4F36">
-  <img src="https://img.shields.io/badge/LANGUAGE-FILIPINO-667126?style=for-the-badge&labelColor=6C4F36">
+  <img src="https://img.shields.io/badge/LANGUAGE-FILIPINO_%26_ENGLISH-667126?style=for-the-badge&labelColor=6C4F36">
   <img src="https://img.shields.io/badge/COVERAGE-BATANGAS_COAST-8BA9D5?style=for-the-badge&labelColor=2F4A28">
 <br>
   <!-- TECHNOLOGIES USED -->
@@ -23,6 +23,8 @@
   <img src="https://img.shields.io/badge/Spring_Boot-API_Development-6DB33F?style=flat&logo=springboot&logoColor=white">
   <img src="https://img.shields.io/badge/MySQL-DATABASE-4479A1?style=flat&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/Dart-FRONTEND-0175C2?style=flat&logo=dart&logoColor=white">
+  <img src="https://img.shields.io/badge/Kotlin-BACKEND-7F52FF?style=flat&logo=kotlin&logoColor=white">
+  <img src="https://img.shields.io/badge/Spring_Security-AUTH-6DB33F?style=flat&logo=springsecurity&logoColor=white">
 
 </div>
   
@@ -94,20 +96,32 @@ To develop a Java-based coastal hazard information and community reporting appli
 
 ## 🛠️ Technologies Used
 
-![Flutter](https://img.shields.io/badge/Flutter-8BA9D5?style=flat-square&logo=flutter&logoColor=2F4A28)
-![Dart](https://img.shields.io/badge/Dart-D5B16F?style=flat-square&logo=dart&logoColor=2F4A28)
+### ⚙️ Backend
+
 ![Java](https://img.shields.io/badge/Java-6C4F36?style=flat-square&logo=openjdk&logoColor=F7E8D7)
+![Kotlin](https://img.shields.io/badge/Kotlin-667126?style=flat-square&logo=kotlin&logoColor=F7E8D7)
 ![Spring_Boot](https://img.shields.io/badge/Spring_Boot-667126?style=flat-square&logo=springboot&logoColor=F7E8D7)
+![Spring_Security](https://img.shields.io/badge/Spring_Security-2F4A28?style=flat-square&logo=springsecurity&logoColor=F7E8D7)
+![JPA](https://img.shields.io/badge/JPA-6C4F36?style=flat-square&logoColor=F7E8D7)
+![Hibernate](https://img.shields.io/badge/Hibernate-6C4F36?style=flat-square&logo=hibernate&logoColor=F7E8D7)
+![Maven](https://img.shields.io/badge/Maven-667126?style=flat-square&logo=apachemaven&logoColor=F7E8D7)
+![Gradle](https://img.shields.io/badge/Gradle-2F4A28?style=flat-square&logo=gradle&logoColor=F7E8D7)
 ![MySQL](https://img.shields.io/badge/MySQL-2F4A28?style=flat-square&logo=mysql&logoColor=F7E8D7)
 
-| Category | Tool |
-|:---|:---|
-| Frontend / GUI Development | Flutter |
-| Frontend Programming Language | Dart |
-| Backend Programming Language | Java |
-| Backend Framework / API Development | Spring Boot |
-| Database Management | MySQL |
----
+### 📱 UI
+
+![Flutter](https://img.shields.io/badge/Flutter-8BA9D5?style=flat-square&logo=flutter&logoColor=2F4A28)
+![Dart](https://img.shields.io/badge/Dart-D5B16F?style=flat-square&logo=dart&logoColor=2F4A28)
+
+| Layer | Category | Tool |
+|:---|:---|:---|
+| **Backend** | Programming Languages | Java, Kotlin |
+| | Framework / API Development | Spring Boot |
+| | Security | Spring Security |
+| | Data Persistence / ORM | JPA, Hibernate |
+| | Build Tools | Maven, Gradle |
+| | Database Management | MySQL |
+| **UI** | Framework and Language | Flutter + Dart |
 
 ## 🧬 OOP Principles Applied
 
@@ -120,7 +134,7 @@ To develop a Java-based coastal hazard information and community reporting appli
 | 🔄 *Polymorphism* | Hazard subclasses provide their own implementations of the `observationPrompt()` method. The application can use the common parent type while displaying guidance appropriate to the specific hazard. |
 | 🎭 *Abstraction* | The parent hazard class defines common hazard behavior while allowing individual hazard subclasses to provide their own implementations. |
 | 🚨 *Exception Handling* | The backend handles errors involving invalid requests, authentication, report processing, and other application operations. |
-| 📦 *Data Handling* | Collections and database repositories are used to manage and retrieve multiple accounts, reports, advisories, and other application records.
+| 📦 *Data Handling* | Collections and database repositories (JPA and Hibernate) are used to manage and retrieve multiple accounts, reports, advisories, and other application records. |
 
 ---
 
