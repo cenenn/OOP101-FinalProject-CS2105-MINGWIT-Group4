@@ -22,6 +22,7 @@
   <img src="https://img.shields.io/badge/Java-BACKEND-ED8B00?style=flat&logo=openjdk&logoColor=white">
   <img src="https://img.shields.io/badge/Spring_Boot-API_Development-6DB33F?style=flat&logo=springboot&logoColor=white">
   <img src="https://img.shields.io/badge/MySQL-DATABASE-4479A1?style=flat&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Dart-FRONTEND-0175C2?style=flat&logo=dart&logoColor=white">
 
 </div>
   
@@ -94,6 +95,7 @@ To develop a Java-based coastal hazard information and community reporting appli
 ## 🛠️ Technologies Used
 
 ![Flutter](https://img.shields.io/badge/Flutter-8BA9D5?style=flat-square&logo=flutter&logoColor=2F4A28)
+![Dart](https://img.shields.io/badge/Dart-D5B16F?style=flat-square&logo=dart&logoColor=2F4A28)
 ![Java](https://img.shields.io/badge/Java-6C4F36?style=flat-square&logo=openjdk&logoColor=F7E8D7)
 ![Spring_Boot](https://img.shields.io/badge/Spring_Boot-667126?style=flat-square&logo=springboot&logoColor=F7E8D7)
 ![MySQL](https://img.shields.io/badge/MySQL-2F4A28?style=flat-square&logo=mysql&logoColor=F7E8D7)
@@ -101,6 +103,7 @@ To develop a Java-based coastal hazard information and community reporting appli
 | Category | Tool |
 |:---|:---|
 | Frontend / GUI Development | Flutter |
+| Frontend Programming Language | Dart |
 | Backend Programming Language | Java |
 | Backend Framework / API Development | Spring Boot |
 | Database Management | MySQL |
